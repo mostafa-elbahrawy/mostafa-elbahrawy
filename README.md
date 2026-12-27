@@ -14,7 +14,7 @@ Since then I have been moving up the stack, from on-device inference to **LLM ag
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| [smart-post-accident-system](https://github.com/mostafa-elbahrawy/smart-post-accident-system) Post-crash response system; crash decisions run on a Raspberry Pi Pico, with a Raspberry Pi 5 as the hub. ITIDA Round 20 funded; 1st place, Microsoft AI Startups Competition. | Python, scikit-learn, Raspberry Pi |
+| [smart-post-accident-system](https://github.com/mostafa-elbahrawy/smart-post-accident-system) | Post-crash response system; crash decisions run on a Raspberry Pi Pico, with a Raspberry Pi 5 as the hub. ITIDA Round 20 funded; 1st place, Microsoft AI Startups Competition. | Python, scikit-learn, Raspberry Pi |
 | [llm-agents-lab](https://github.com/mostafa-elbahrawy/llm-agents-lab) | A working lab for building agents from scratch: tool use, retrieval, evaluation, cost budgets. | Python, LLM APIs |
 
 ## 🧰 Toolbox
