@@ -1,18 +1,6 @@
-<div align="center">
-
-# Mostafa Elbahrawy
-
-**Computer & Control engineer · machine learning for embedded systems · LLM agents**
-
-[![Email](https://img.shields.io/badge/mostafa.hamdyy2@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mostafa.hamdyy2@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-mostafa--elbahrawy-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mostafa-elbahrawy)
-![Egypt](https://img.shields.io/badge/Egypt-2E7D32?style=flat-square&logo=googlemaps&logoColor=white)
-
-</div>
-
 I build systems that turn sensor data into decisions.
 
-My graduation project, a **Smart Post-Accident System**, runs an SVM crash-detection model on a Raspberry Pi 5: it reads vehicle sensor data, recognises an accident, and raises an alert. ITIDA funded it (Round 20), and it took first place in the Microsoft AI Startups Competition.
+My graduation project, a **Smart Post-Accident System**, handles post-crash response from detection to alerts; crash decisions run on a Raspberry Pi Pico, with a Raspberry Pi 5 as the hub. ITIDA funded it (Round 20), and it took first place in the Microsoft AI Startups Competition.
 
 Since then I have been moving up the stack, from on-device inference to **LLM agents that call tools, retrieve real documents, and stay inside a budget**.
 
