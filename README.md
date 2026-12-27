@@ -2,7 +2,7 @@
 
 **Computer & Control engineer · machine learning for embedded systems · LLM agents**
 
-Ismailia, Egypt · [mostafa.hamdyy2@gmail.com](mailto:mostafa.hamdyy2@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mostafa-elbahrawy)
+Egypt · [mostafa.hamdyy2@gmail.com](mailto:mostafa.hamdyy2@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mostafa-elbahrawy)
 
 I build systems that turn sensor data into decisions. My graduation project, a **Smart Post-Accident System**, runs an SVM crash-detection model on a Raspberry Pi 5: it reads vehicle sensor data, recognises an accident, and raises an alert. It was funded by ITIDA (Round 20) and took first place in the Microsoft AI Startups Competition.
 
